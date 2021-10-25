@@ -3,11 +3,6 @@ We dispatch the duergar on Syphon's ship. We find a bit of gold, and a map of te
 
 Imdra believes our story about the duergar squatters.
 
-## 2021-08-14
-We approach the dwarven bunker and alert the lookout (yay, us...). We dispatch a good chunk of the duergar, find some goats, and a zombie ogre. We knocked the duergar "noble" unconscious and effectively ransack the place. The duergar have been searching for shardelin in order to forge a dragon. They want to destroy all the people in Ten Towns. Xardorok Sunblight is the duergar's leader's father. Raya kills the last duergars, not able to abide by that kind of wanton destruction (and leaning a little more into his savage temptations).
-
-We explore the rest of the fort. We find the color-changing lantern, some glass shards, and a crumpled piece of paper. Some of the shards are of the same material that turned Sindrii evil. It's called chardalyn. We find 24gp and some silver. The paper is from N's brother, and says that he'll be "waiting at the ferry in Easthaven" at their new base, continuing the search from chardalyn. We find a bunch of fungus zombies in jail cells. We loot through bags and crates, find pearls, daggers, navigator's tools, a potion, and 73 silver. The potion is a basic potion of healing.
-
 ## 2021-09-05
 We return the stolen items, and then take advantage of a free stay at the inn. We meet Raygarth, Sindrii's teacher, who joins the party. Raygarth shared a bunch of knowledge about stuff lately. There are rumors of treasure aboard a sunken ship in the Sea of Moving Ice (probably the Dark Duchess, my ship). He also heard stuff about the demon lord, Levistus and people who were "lost" in a blizzard, but then came back unexpectedly. They're colder emotionally. That's all we got as far as a link to Sindrii. Nothing about any "blessing of the frost maiden" or anything.
 
@@ -24,6 +19,11 @@ Syphon - male tiefling. Captain of the easthaven ferry. He reacted strangely whe
 I confirm that the ship is the Dark Duchess. It suddenly appeared a quarter mile from shore.
 
 We investigate the Easthaven Ferry and find evidence of squatters.
+
+## 2021-08-14
+We approach the dwarven bunker and alert the lookout (yay, us...). We dispatch a good chunk of the duergar, find some goats, and a zombie ogre. We knocked the duergar "noble" unconscious and effectively ransack the place. The duergar have been searching for shardelin in order to forge a dragon. They want to destroy all the people in Ten Towns. Xardorok Sunblight is the duergar's leader's father. Raya kills the last duergars, not able to abide by that kind of wanton destruction (and leaning a little more into his savage temptations).
+
+We explore the rest of the fort. We find the color-changing lantern, some glass shards, and a crumpled piece of paper. Some of the shards are of the same material that turned Sindrii evil. It's called chardalyn. We find 24gp and some silver. The paper is from N's brother, and says that he'll be "waiting at the ferry in Easthaven" at their new base, continuing the search from chardalyn. We find a bunch of fungus zombies in jail cells. We loot through bags and crates, find pearls, daggers, navigator's tools, a potion, and 73 silver. The potion is a basic potion of healing.
 
 ## 2021-07-24
 Sindrii's diety is Eldath, Goddess of Peace. We take watches the first night and hear wolves, but nothing really happens. Raya offers a prayer to Eldath on behalf of Sindrii. The second night, we are attacked by either crag-cats or wolves. Sindrii died heroically in the battle.
