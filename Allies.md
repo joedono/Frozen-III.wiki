@@ -1,5 +1,3 @@
-# Allies
-
 ## Party
 * Sindrii - Gnome Cleric. Healed me after I wandered in from the blizzard
 * Raygarth - Sindrii's mentor. Took over in the party after Sindrii died
