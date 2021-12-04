@@ -16,6 +16,11 @@
 * Cora - Proprieter of the Buried Treasure inn in Brennen. We "rescued" her son from the cult in Caer Dinevall.
 * Mier - Tiefling boy. Ex-cult member from Caer Dinevall. Now devoted to Sindrii and staying at her temple in Byrn Shander.
 
+# Targos
+- Garrett - A man we rescued from Kelvin's Cairn
+- Good Boy - Garrett's really good dog
+- Keagan Velloran - Garrett's fiance
+
 # Easthaven
 * Danith Weyland - human speaker of Easthaven
 * Imdra Arlagath - half-elf captain of the guard in Easthaven

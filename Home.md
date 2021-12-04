@@ -1,3 +1,12 @@
+# 2021-12-03
+Raya learned the last ritual spell out of the spellbook the party found on Kelvin's Cairn, so we can be on the lookout for a purveyor of magical items we can sell it to.
+
+We met up for breakfast and discussed whether to pursue the Dark Duchess or the pathway map. Imdra approaches us and we discuss Xardarok Sunblight and the threat he poses. She agreed that looking at the location on the Spine of the World, but warned that sled dogs probably wouldn't cut it. With some proper finances, we should be able to purchase axe beaks, which should climb the mountains just fine.
+
+Imdra mentioned treasure at the bottom of Lac Dinneshere of Easthaven, and that there ABSOLUTELY WASN'T ANY TREASURE DOWN THERE. (quest?)
+
+We agree to check out the Dark Duchess in hopes of recovering enough treasure to purchase axe beaks for the journey up the Spine of the World. We bed down in Byrn Shander after Raygarth fails to sell the hare that he and Loomis caught.
+
 # 2021-10-09
 We dispatch the duergar on Syphon's ship. We find a bit of gold, and a map of ten-towns with some routes laid out, the majority of the towns and significant landmarks marked, as well as a few other non-descript places. We head back into Easthaven and attempt to track down, Imdra, the captain of the guard so that Raygarth can notify them and establish a relationship. We also notify Syphon that he no longer has squatters on his boat, which he denies having in the first place. We meet up at the Wet Trout.
 
@@ -35,7 +44,19 @@ We trek back towards Kelvin's Cairn. We encounter some tracks made by an ogre pu
 # 2021-07-02
 We investigated the yeti cave, and were told to leave by the occupants. We found ice trophies of the heads of some previous victims, including a goliath who we can assume was one of Garrett's expedition party. Sindrii heard sobbing from what might have been a survivor that we could rescue. We attempt to leave the cave, only to be caught by the father yeti returning from a hunt. Zamul successfully "negotiated" with the yeti that Zamul would bring back a crag cat carcass in exchange for the halfling still in the yeti's custody. We eventually agreed that I would be left in the yeti cave as collatoral while Zamul went and got the crag cat.
 
-The yeti leaves the Perilou, the halfling, with the party outside the cave. She is heavily injured. Zamul gets the crag-cat corpse for the exchange. Raya entertains the yeti child. We make the exchange, and take the halfling out. The yeti mention a backyard mess, where we find a ruined camp with a dead dwarf and tiefling. The dwarf is headless. Raya finds some acutrements on the dwarf. Raya also finds a spell book and a potion on the tiefling. Sindrii identifies the Potion of Invisibility. The spellbook contains alter self, cloud of daggers, comprehend languages, detect magic, expeditious retreat, scorching ray, shield, suggestion, Tenser’s floating disk.
+The yeti leaves the Perilou, the halfling, with the party outside the cave. She is heavily injured. Zamul gets the crag-cat corpse for the exchange. Raya entertains the yeti child. We make the exchange, and take the halfling out. The yeti mention a backyard mess, where we find a ruined camp with a dead dwarf and tiefling. The dwarf is headless. Raya finds some accoutrements on the dwarf. Raya also finds a spell book and a potion on the tiefling. Sindrii identifies the Potion of Invisibility. The spellbook contains:
+
+1. comprehend languages lvl 1
+2. detect magic lvl 1
+3. expeditious retreat lvl 1
+4. shield lvl 1
+5. Tenser’s floating disk lvl 1
+6. suggestion lvl 2
+7. scorching ray lvl 2
+8. alter self lvl 2
+9. cloud of daggers lvl 2
+
+He can learn Comprehend Languages, Detect Magic, and Tenser's Floating Disk.
 
 # 2021-06-25
 We scale Kelvin's Cairn and manage to survive an avalanche. Further up the mountain, we encounter a buried, but alive, Garrett. He leads us up the mountain to find his friends. We found a yeti cave with lots of blood outside. Apparently, some of Garret's expedition buddies were attempting to hunt a great winter beast. We start to investigate the yeti cave.
