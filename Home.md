@@ -5,7 +5,9 @@ We met up for breakfast and discussed whether to pursue the Dark Duchess or the 
 
 Imdra mentioned treasure at the bottom of Lac Dinneshere of Easthaven, and that there ABSOLUTELY WASN'T ANY TREASURE DOWN THERE. (quest?)
 
-We agree to check out the Dark Duchess in hopes of recovering enough treasure to purchase axe beaks for the journey up the Spine of the World. We bed down in Byrn Shander after Raygarth fails to sell the hare that he and Loomis caught.
+We agree to check out the Dark Duchess in hopes of recovering enough treasure to purchase axe beaks for the journey up the Spine of the World. We bed down in Byrn Shander after Raygarth fails to sell the hare that he and Loomis caught. We make our way to Bremen. We decide to leave our dogs with "Tommy Boy" with enough money to watch the dogs for 10 days (40s). Turns out Tommy cared for these dogs when they were part of Torga's band... before we murdered them. We set off for the Sea of Moving Ice.
+
+On our way, we discover a corpse tied to a chair in the blizzard. We investigate it and are attacked by something rising out of the snow. It's Arveiaturace (Ava), an Ancient White Dragon that sits on top of a glacier. The stories say that she is a fearsome predator, that she has a legendary rider Melethron(?), and that she is blind. We successfully escaped into the blizzard without much of a fight. We arrived at the Sea of Moving Ice.
 
 # 2021-10-09
 We dispatch the duergar on Syphon's ship. We find a bit of gold, and a map of ten-towns with some routes laid out, the majority of the towns and significant landmarks marked, as well as a few other non-descript places. We head back into Easthaven and attempt to track down, Imdra, the captain of the guard so that Raygarth can notify them and establish a relationship. We also notify Syphon that he no longer has squatters on his boat, which he denies having in the first place. We meet up at the Wet Trout.
