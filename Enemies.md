@@ -8,3 +8,4 @@
 
 # ???
 Xardorok Sunblight - Big bad evil that we're prophesized to fight?
+Arveiaturace - A legendary Ancient White Dragon. Used to travel with Melethron, her rider. He is now a frozen corpse attached to his saddle on her back and she is blind. She is easily angered but also easily escaped.
