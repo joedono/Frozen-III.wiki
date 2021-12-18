@@ -1,3 +1,26 @@
+# 2021-12-17
+We meet up after the fight with Ava after about an hour. The blizzard is in full swing. We camp. Loomis hears ominous whisper on the air and a strange light approaching the camp. The light is a Cold Light Walker, which we engage in battle and defeat it. We finish our rest and make it to the sea. We hike across the sea to the Dark Duchess and hear feral growling from within. At least it's not ghosts!
+
+We get onto the ship and make our way into the Captain's Quarters. We find the captain's corpse with a chest and a book. Raya takes his hat, Zamul takes the chest, and Raya takes the book. The book is the journal of Captain Bluemoon. We also find a key with a head in the shape of a rat's skull. It's *most likely* the key to the chest that Zamul is carrying. We find some miscellaneous supplies in other rooms. We find the map room, the storage room, the first mate's room (Raya's room), and the surgeon's room.
+
+In the storage room, we find:
+- Hooded Lantern
+- 3 flasks of oil
+- Soap
+- Manacles
+- Torches
+
+In the surgeon's room, we find:
+- Healer's Kit
+- Vial of Clear Liquid - Holy Water
+- 3 Vials of Colored Liquid - possibly antitoxin
+
+We head into the basement and encounter a troll. We somehow manage to dispatch the troll and locate a frozen hoard of treasure. Raya headed out to explore the rest of the ship. He found a goat that was SOMEHOW still alive after the sinking and unsinking of the ship. Raya destroys the goat, not trusting anything about this. Raya also finds a broken crate that has the symbol of a smiling face of a drow with an eyepatch and a glorious hat. There's some elvish script that says *The best rum from your friend's at One-Eyed Jack's*. Zamul breaks through the first layer of ice and gets 275gp.
+
+Raya finishes exploring the ship. He discovers a small gaggle of kobolds that were attempting to defend themselves against the troll. Raya intimidates them and leaves. Zamul finishes chipping through the second layer and finds 225gp, 3 quartz (50gp each), 1 cracked aquamarine (250gp), 1 archer figurine with magic script engraved on it (Spell Scroll of Remove Curse). We chip away at the third layer of ice and get 221gp, a griffon statue (250gp), a black pearl (500gp), a peridot (300gp), small globe (probably magical), a beautiful quiver (also possibly magical).
+
+The group is at an impasse. We could chip through a couple more layers of ice and risk the dragon that owns this horde coming back and finding us, or we could cut and run.
+
 # 2021-12-03
 Raya learned Tenser's Floating Disk, the last ritual spell out of the spellbook the party found on Kelvin's Cairn, so we can be on the lookout for a purveyor of magical items we can sell it to.
 
