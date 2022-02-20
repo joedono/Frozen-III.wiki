@@ -1,3 +1,10 @@
+# 2022-02-19
+We manage to escape from the ship with 2/3 of the dragon horde. We make our way back to Bremen and stay the night at Coral's inn. We divide the loot, identify the magical items as a Driftglobe and a magical quiver with extradimensional compartments. We divide the loot and take a long rest.
+
+We travel to Byrn Shander to unload our supplies, sell our gems, sell the dogs and dogsleds, and purchase some axe beaks. Everyone has some shenanigans in order to acquire their axe beaks. Einheart, Xavier, Leg, and Nova are the axe beaks. We set out for the southern point on the map, located in the Spine of the World. We encounter a frost giant riding a mammoth coming back from a hunting trip. We reach the base of the Spine of the World without much issue.
+
+However, near the base, we encounter a flying creature that appears to be made of ice. It circles once over us and then heads towards Ten Towns.
+
 # 2021-12-17
 We meet up after the fight with Ava after about an hour. The blizzard is in full swing. We camp. Loomis hears ominous whisper on the air and a strange light approaching the camp. The light is a Cold Light Walker, which we engage in battle and defeat it. We finish our rest and make it to the sea. We hike across the sea to the Dark Duchess and hear feral growling from within. At least it's not ghosts!
 
