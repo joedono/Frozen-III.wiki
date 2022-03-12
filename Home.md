@@ -1,7 +1,9 @@
 # 2022-03-11
 We meet Jartha and a human woman named Vlen. Vlen has a business proposition for us, but suggests that we deal with the dragon first. We book it for Easthaven and arrive a little way into the dragon's razing the town.
 
-Zamul manages to grapple the dragon with a grappling hook while the rest of us run around the town doing various things. A little way into the fight, the dragon flies away.
+Zamul manages to grapple the dragon with a grappling hook while the rest of us run around the town doing various things. A little way into the fight, the dragon flies away north. We take a long rest in what's left of Easthaven, then we set out for Bryn Shander, where we think the dragon will attack eventually. It's the most fortified city and where most of the refugees are headed.
+
+We make it to Bryn Shander ahead of the dragon and volunteer for the militia.
 
 # 2022-02-19
 We manage to escape from the ship with 2/3 of the dragon horde. We make our way back to Bremen and stay the night at Coral's inn. We divide the loot, identify the magical items as a Driftglobe and a magical quiver with extradimensional compartments. We divide the loot and take a long rest.
