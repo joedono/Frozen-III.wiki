@@ -17,9 +17,10 @@
 * Mier - Tiefling boy. Ex-cult member from Caer Dinevall. Now devoted to Sindrii and staying at her temple in Byrn Shander.
 
 # Targos
-- Garrett - A man we rescued from Kelvin's Cairn
-- Good Boy - Garrett's really good dog
-- Keagan Velloran - Garrett's fiance
+* Garrett - A man we rescued from Kelvin's Cairn
+* Good Boy - Garrett's really good dog
+* Keagan Velloran - Garrett's fiance
+* Jartha - dwarf mountain guide
 
 # Easthaven
 * Danith Weyland - human speaker of Easthaven
@@ -27,3 +28,5 @@
 * Nymetra Ryeskin - proprieter of the Wet Trout tavern. Devout follower of Auril, the Frost Maiden. Believes in sacrificing people.
 * Flemmer and Blemmer - twin halflings. Waiters at the Wet Trout
 * Syphon - male tiefling. Captain of the easthaven ferry. He reacted strangely when I mentioned the possibility of squatters in the ferry
+
+* Vlen - one-eyed human woman we met at the Spine of the World
