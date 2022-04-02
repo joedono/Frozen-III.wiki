@@ -1,3 +1,6 @@
+# 2022-04-01
+We set ourselves up to defend Bryn Shander as the dragon approaches. It was difficult, but we managed to drive off the mechanical dragon before it does too much damage to Bryn Shander.
+
 # 2022-03-11
 We meet Jartha and a human woman named Vlen. Vlen has a business proposition for us, but suggests that we deal with the dragon first. We book it for Easthaven and arrive a little way into the dragon's razing the town.
 
