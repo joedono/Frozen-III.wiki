@@ -1,6 +1,10 @@
 # 2022-04-01
 We set ourselves up to defend Bryn Shander as the dragon approaches. It was difficult, but we managed to drive off the mechanical dragon before it does too much damage to Bryn Shander.
 
+After the dragon leaves, we take stock of the town and run into the speaker Trovis from Kaer Conig. He's drunk and sobbing about how he failed his town. He mentions that he saw duergar killing people while the dragon was rampaging. He wanders off before we can get more info, and we make our way towards town hall again. We find some small disturbances in the snow. Turns out those disturbances were being cause by invisible duergar, which we promptly engage in combat. We find the mayor, who promptly orders us to go after the dragon again.
+
+We head out into a driving blizzard towards the Spine of the World again.
+
 # 2022-03-11
 We meet Jartha and a human woman named Vlen. Vlen has a business proposition for us, but suggests that we deal with the dragon first. We book it for Easthaven and arrive a little way into the dragon's razing the town.
 
