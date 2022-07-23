@@ -1,3 +1,13 @@
+# 2022-07-22
+We try and fail to expel our little duergar friend from the keep. We lose sight of him and continue to explore the fortress. We find Lady Musgart, the duergar who seems to be against Xardarok. She's actually betrothed to him. He's promised her rulership over Icewind Dale. We convince her to leave her operations, on the condition that we take down Xardarok, which was our plan anyway. She tells us that Xardarok is downstairs. She also tells us that "Grandorphor Ale" can possibly be used as a code word to declare that we are her allies and disuade Duergar loyal to her from attacking us.
+
+We explore more. We find a room full of animated armor and dispatch them. We find another bedroom with a mimic, which we destroy. We find a chimney, and finally decide to ride the elevator down to the basement. We almost immediately run into a duergar in a mech, writhing in pain. We dispatch him. We find a barbed devil disguised as a duergar... priest?
+
+We roll initiative.
+
+# ????-??-??
+Missed a session
+
 # 2022-04-01
 We set ourselves up to defend Bryn Shander as the dragon approaches. It was difficult, but we managed to drive off the mechanical dragon before it does too much damage to Bryn Shander.
 
